@@ -1,0 +1,34 @@
+{
+  "name": "lines",
+  "version": "1.0.0",
+  "description": "Lines Datagram Transport Protocol and Patches Fractal Routing",
+  "keywords": "lines, patches, transport, routing, datagram, reliable, encryption",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ksee6/lines"
+  },
+  "frameworks": "*",
+  "platforms": "*",
+  "headers": [
+    "Lines/Lines.hpp",
+    "Lines/Patches.hpp"
+  ],
+  "dependencies": {
+    "standard": "*"
+  },
+  "build": {
+    "includeDir": "include",
+    "srcDir": "src",
+    "srcFilter": [
+      "+<*>",
+      "+<Lines/*.cpp>",
+      "-<tests/**>",
+      "-<dev/**>",
+      "-<build/**>"
+    ],
+    "flags": [
+      "-std=gnu++17",
+      "-frtti"
+    ]
+  }
+}
